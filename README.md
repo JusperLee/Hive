@@ -20,7 +20,7 @@
 ## 💥 News
 
 - [2026-05-21] **Hive-ALL** is now also available on **[ModelScope](https://modelscope.cn/datasets/JusperLee/Hive-All/files)** for users in China who prefer faster downloads via the ModelScope mirror. 🇨🇳🚀
-- [2026-05-19] We release **[Hive-ALL](https://huggingface.co/datasets/JusperLee/Hive-ALL)**, the pre-generated mixed audio dataset (285 GB, WebDataset format, 2-source mixtures at 44.1 kHz). No need to re-mix from metadata. 🚀
+- [2026-05-19] We release **[Hive-ALL](https://huggingface.co/datasets/JusperLee/Hive-ALL)**, the pre-generated mixed audio dataset (9.17 TB, WebDataset format). No need to re-mix from metadata. 🚀
 - [2026-03-09] We release `infer_audiosep.py` for one-command AudioSep inference in Hive. The script automatically downloads config and checkpoints from [JusperLee/AudioSep-hive](https://huggingface.co/JusperLee/AudioSep-hive). 🚀
 - [2026-03-09] We release `infer_flowsep.py` for one-command FlowSep inference in Hive, with automatic config and checkpoint download from [JusperLee/FlowSep-hive](https://huggingface.co/JusperLee/FlowSep-hive). 🚀
 - [2026-03-09] We release `app.py`, a unified Gradio demo that supports both **AudioSep-hive** and **FlowSep-hive** in a single interface. 🚀
